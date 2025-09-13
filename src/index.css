@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+.gradient-hero {
+  background: radial-gradient(1200px 600px at 10% 10%, rgba(245,158,11,0.15), transparent),
+              radial-gradient(800px 400px at 90% 20%, rgba(11,43,75,0.15), transparent);
+}
+
+.card {
+  @apply bg-white/90 backdrop-blur border border-white/30 shadow-glow rounded-xl;
+}
+
+.btn {
+  @apply inline-flex items-center gap-2 px-4 py-2 rounded-lg font-medium transition
+         bg-trika-orange text-white hover:-translate-y-0.5 hover:shadow-glow focus:outline-none focus:ring-2 focus:ring-trika-orange/50;
+}
+
+.btn-outline {
+  @apply inline-flex items-center gap-2 px-4 py-2 rounded-lg font-medium transition
+         border border-trika-orange text-trika-orange hover:bg-trika-orange hover:text-white;
+}

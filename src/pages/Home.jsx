@@ -1,0 +1,51 @@
+import { motion } from 'framer-motion'
+import { Link } from 'react-router-dom'
+
+export default function Home() {
+  return (
+    <div>
+      <section className="gradient-hero">
+        <div className="max-w-6xl mx-auto px-4 py-24 grid md:grid-cols-2 gap-10 items-center">
+          <motion.div initial={{opacity:0, y:10}} animate={{opacity:1, y:0}} transition={{duration:0.6}}>
+            <h1 className="text-4xl md:text-5xl font-extrabold text-trika-navy leading-tight">
+              TRIKA ÉNERGIE
+            </h1>
+            <p className="mt-4 text-lg text-brand-900/80">
+              Entreprise spécialisée en <span className="font-semibold">installations électriques</span>,{" "}
+              <span className="font-semibold">maintenance & dépannage</span> et{" "}
+              <span className="font-semibold">raccordement de câbles de puissance</span>.
+            </p>
+            <ul className="mt-6 space-y-2 text-brand-900/80">
+              <li>• <span className="font-medium">Histoire :</span> née de l’envie d’apporter un service fiable et humain.</li>
+              <li>• <span className="font-medium">Objectif :</span> sécurité, qualité et délais maîtrisés.</li>
+              <li>• <span className="font-medium">Zone :</span> PACA — Nice & alentours.</li>
+            </ul>
+            <div className="mt-8 flex gap-3">
+              <a href="tel:+33764294368" className="btn">07 64 29 43 68</a>
+              <Link to="/services" className="btn-outline">Découvrir nos services</Link>
+            </div>
+          </motion.div>
+          <motion.div initial={{opacity:0, scale:0.95}} animate={{opacity:1, scale:1}} transition={{duration:0.6, delay:0.1}} className="card p-4">
+            <img src="/trika-logo-gras.jpg" alt="Logo Trika Énergie" className="rounded-lg w-full object-contain" />
+          </motion.div>
+        </div>
+      </section>
+
+      <section className="max-w-6xl mx-auto px-4 py-16">
+        <h2 className="text-2xl font-bold text-trika-navy">Pourquoi nous choisir ?</h2>
+        <div className="grid md:grid-cols-3 gap-6 mt-6">
+          {[
+            {title:'Réactivité',desc:'Interventions rapides et claires.'},
+            {title:'Qualité',desc:'Matériels certifiés et normes respectées.'},
+            {title:'Transparence',desc:'Devis gratuit et suivi chantier.'},
+          ].map((c,i)=>(
+            <motion.div key={i} initial={{opacity:0, y:15}} whileInView={{opacity:1,y:0}} viewport={{once:true}} transition={{delay:i*0.05}} className="card p-6">
+              <h3 className="font-semibold text-trika-navy">{c.title}</h3>
+              <p className="text-brand-900/80 mt-2">{c.desc}</p>
+            </motion.div>
+          ))}
+        </div>
+      </section>
+    </div>
+  )
+}
