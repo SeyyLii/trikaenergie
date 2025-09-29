@@ -24,6 +24,7 @@ export default function Footer() {
             <li><a className="underline" href="/contact">Contact</a></li>
             <li><a className="underline" href="/politique-confidentialite">Politique de confidentialité</a></li>
             <li><a className="underline" href="#">SIRET : 935 067 645 00025</a></li>
+            <li><a className="underline" href="https://g.page/r/CUQZEQO41D_eEBM/review"> Google Business </a></li>
           </ul>
         </div>
       </div>
