@@ -16,8 +16,8 @@ export default function Home() {
               <span className="font-semibold">raccordement de câbles de puissance</span>.
             </p>
             <ul className="mt-6 space-y-2 text-brand-900/80">
-              <li>• <span className="font-medium">Histoire :</span> née de l’envie d’apporter un service fiable et humain.</li>
-              <li>• <span className="font-medium">Objectif :</span> sécurité, qualité et délais maîtrisés.</li>
+              <li>• <span className="font-medium">Histoire :</span> Forte de 12 ans de pratique dans l'électricité auprès de clients variés, l'entreprise c'est développée autour de ce point central : offrir un service humain, réactif et durable.</li>
+              <li>• <span className="font-medium">Objectif :</span> Trika Energie se veut assurer des installations électriques sûres et durables. La priorité est de répondre aux besoins de chaque client avec sérieux, clarté et transparence.</li>
               <li>• <span className="font-medium">Zone :</span> PACA — Nice & alentours.</li>
             </ul>
             <div className="mt-8 flex gap-3">
