@@ -2,8 +2,8 @@ import { useState } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
 
 // Placeholder images grid - user can replace files in /public/realisations
-const gallery = Array.from({length: 8}).map((_,i)=> ({
-  src: `/realisations/chantier-${i+1}.jpg`,
+const gallery = Array.from({length: 5}).map((_,i)=> ({
+  src: `/realisations/image${i+1}.jpeg`,
   alt: `Chantier ${i+1}`
 }))
 
