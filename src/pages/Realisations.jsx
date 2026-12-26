@@ -1,11 +1,6 @@
 import { useState } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
-
-// Placeholder images grid - user can replace files in /public/realisations
-const gallery = Array.from({length: 9}).map((_,i)=> ({
-  src: `/realisations/image${i+1}.jpeg`,
-  alt: `Chantier ${i+1}`
-}))
+import { photos } from '../photos'
 
 export default function Realisations() {
   const [active, setActive] = useState(null)
@@ -16,9 +11,10 @@ export default function Realisations() {
       <p className="text-brand-900/80 mt-2">Quelques chantiers récents.</p>
 
       <div className="grid sm:grid-cols-2 md:grid-cols-3 gap-4 mt-8">
-        {gallery.map((g,i)=>(
+        {photos.map((g,i)=>(
           <motion.button key={i} whileHover={{scale:1.02}} onClick={()=>setActive(g)} className="card overflow-hidden">
-            <img src={g.src} alt={g.alt} className="w-full h-48 object-cover" />
+            <img src={g.src} alt={g.titre} className="w-full h-72 object-contain bg-slate-100" />
+            <p className="p-3 text-sm font-medium text-trika-navy">{g.titre}</p>
           </motion.button>
         ))}
       </div>
@@ -28,7 +24,7 @@ export default function Realisations() {
           <motion.div className="fixed inset-0 bg-black/70 z-50 grid place-items-center p-6"
             initial={{opacity:0}} animate={{opacity:1}} exit={{opacity:0}} onClick={()=>setActive(null)}>
             <motion.img
-              src={active.src} alt={active.alt}
+              src={active.src} alt={active.titre}
               initial={{scale:0.9, opacity:0}} animate={{scale:1, opacity:1}} exit={{scale:0.9, opacity:0}}
               className="max-h-[85vh] rounded-lg shadow-2xl"
             />
