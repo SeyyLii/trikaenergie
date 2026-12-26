@@ -1,5 +1,6 @@
 import { motion } from 'framer-motion'
 import { Link } from 'react-router-dom'
+import { communes } from '../data'
 
 export default function Home() {
   return (
@@ -13,12 +14,12 @@ export default function Home() {
             <p className="mt-4 text-lg text-brand-900/80">
               Électricien à Aspremont et Nice, spécialisé en <span className="font-semibold">installations électriques</span>,{" "}
               <span className="font-semibold">maintenance & dépannage</span> et{" "}
-              <span className="font-semibold">raccordement de câbles de puissance</span>.
+              <span className="font-semibold">raccordement de câbles de puissance</span>. Rénovation électrique et motorisation de portail.
             </p>
             <ul className="mt-6 space-y-2 text-brand-900/80">
               <li>• <span className="font-medium">Histoire :</span> Fort de 12 ans de pratique dans l'électricité auprès de clients variés, l'entreprise s'est développée autour de ce point central : offrir un service humain, réactif et durable.</li>
               <li>• <span className="font-medium">Objectif :</span> Trika Energie s'engage à assurer des installations électriques sûres et durables. La priorité est de répondre aux besoins de chaque client avec sérieux, clarté et transparence.</li>
-              <li>• <span className="font-medium">Zone :</span> Aspremont, Nice & alentours (Alpes-Maritimes).</li>
+              <li>• <span className="font-medium">Zone :</span> Aspremont, Nice, Cagnes-sur-Mer, Antibes, Cannes et alentours.</li>
             </ul>
             <div className="mt-8 flex gap-3">
               <a href="tel:+33764294368" className="btn">07 64 29 43 68</a>
@@ -45,6 +46,32 @@ export default function Home() {
             </motion.div>
           ))}
         </div>
+      </section>
+
+      <section className="max-w-6xl mx-auto px-4 pb-16">
+        <h2 className="text-2xl font-bold text-trika-navy">Ce que disent les clients</h2>
+        <p className="text-brand-900/80 mt-2">Noté 5/5 sur Google.</p>
+        <div className="grid md:grid-cols-3 gap-6 mt-6">
+          {[
+            {name:'Sabrina', text:"Artisan sérieux, ponctuel et très professionnel. Les finitions sont impeccables, les délais ont été respectés"},
+            {name:'Imane', text:"Nous lui avons fait appel pour la pose d’une prise en hauteur. Le travail est propre, soigné et bien fait."},
+            {name:'Najwâ', text:"Un travail de qualité et l’électricien est tout autant à l’écoute que professionnel."},
+          ].map((a)=>(
+            <figure key={a.name} className="card p-6">
+              <p className="text-trika-orange" aria-label="5 étoiles sur 5">★★★★★</p>
+              <blockquote className="text-brand-900/80 mt-2">« {a.text} »</blockquote>
+              <figcaption className="mt-3 text-sm font-medium text-trika-navy">{a.name}, avis Google</figcaption>
+            </figure>
+          ))}
+        </div>
+        <a href="https://share.google/ZNGALEV518kdosYGw" target="_blank" rel="noopener noreferrer" className="btn-outline mt-6">Voir tous les avis</a>
+      </section>
+
+      <section className="max-w-6xl mx-auto px-4 pb-16">
+        <h2 className="text-2xl font-bold text-trika-navy">Communes desservies</h2>
+        <ul className="flex flex-wrap gap-3 mt-6">
+          {communes.map((c)=>(<li key={c} className="card px-4 py-2">{c}</li>))}
+        </ul>
       </section>
     </div>
   )
