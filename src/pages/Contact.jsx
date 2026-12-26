@@ -2,6 +2,7 @@ import { useRef, useState } from 'react'
 import emailjs from '@emailjs/browser'
 import { loadRecaptcha } from '../lib/recaptcha'
 import MapPACA from '../components/MapPACA'
+import { communes, horaires } from '../data'
 
 const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/i
 
@@ -147,10 +148,13 @@ export default function Contact() {
           <ul className="mt-3 space-y-2 text-brand-900/80">
             <li>Tél : <a href="tel:+33764294368" className="underline">07 64 29 43 68</a></li>
             <li>Email : <a href="mailto:contact@trikaenergie.fr" className="underline">contact@trikaenergie.fr</a></li>
-            <li>Zone d’intervention : PACA, Nice et alentours</li>
+            <li>Zone d’intervention : {communes.join(', ')}</li>
+            <li>{horaires}</li>
           </ul>
 
-          <MapPACA />
+          <div className="isolate">
+            <MapPACA />
+          </div>
         </div>
       </div>
     </div>
