@@ -1,6 +1,7 @@
 import { motion } from 'framer-motion'
 import { Link } from 'react-router-dom'
 import { communes } from '../data'
+import Diaporama from '../components/Diaporama'
 
 export default function Home() {
   return (
@@ -31,6 +32,8 @@ export default function Home() {
           </motion.div>
         </div>
       </section>
+
+      <Diaporama />
 
       <section className="max-w-6xl mx-auto px-4 py-16">
         <h2 className="text-2xl font-bold text-trika-navy">Pourquoi nous choisir ?</h2>
