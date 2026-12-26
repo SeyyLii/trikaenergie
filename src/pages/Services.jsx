@@ -1,20 +1,56 @@
 import { motion } from 'framer-motion'
+import { communes, horaires } from '../data'
 
 const items = [
   {
-    title: "Installations électriques",
-    desc: "Neuf et rénovation : tableaux, prises, éclairage, domotique, mises aux normes.",
+    title: "Dépannage électrique urgent",
+    desc: "Panne de courant, disjoncteur qui saute, court-circuit : diagnostic et remise en service sécurisée.",
+    icon: "🚨",
+  },
+  {
+    title: "Remplacement de tableau électrique",
+    desc: "Remplacement d’un tableau vétuste ou non conforme et mise en sécurité de l’installation.",
+    icon: "🔌",
+  },
+  {
+    title: "Rénovation électrique d’appartement",
+    desc: "Remise à neuf de l’installation : tableau, circuits, prises et éclairage, dans le respect des normes.",
+    icon: "🏠",
+  },
+  {
+    title: "Mise aux normes électriques",
+    desc: "Contrôle et mise en conformité de votre installation, pour particuliers et professionnels.",
+    icon: "✅",
+  },
+  {
+    title: "Prises et éclairage",
+    desc: "Création ou remplacement de prises, interrupteurs et luminaires, en neuf comme en rénovation.",
     icon: "💡",
   },
   {
-    title: "Maintenance & Dépannage",
-    desc: "Diagnostic, recherche de panne, remise en service rapide et sécurisée.",
-    icon: "🛠️",
+    title: "Motorisation de portail",
+    desc: "Pose et raccordement électrique de motorisation pour portail battant ou coulissant.",
+    icon: "🚪",
   },
   {
-    title: "Câbles de puissance",
-    desc: "Raccordements industriels, tirage et repérage, tests et conformité.",
+    title: "Éclairage LED intérieur et extérieur",
+    desc: "LED en extérieur, LED sous profilé et dans faux plafond ou corniche en intérieur.",
+    icon: "✨",
+  },
+  {
+    title: "Raccordement de câbles",
+    desc: "Cossage, sertissage et manchonnage de câbles cuivre et aluminium.",
     icon: "⚡",
+  },
+  {
+    title: "Domotique",
+    desc: "Volets, lumières et chauffage pilotables depuis votre téléphone.",
+    icon: "📱",
+  },
+  {
+    title: "Maintenance",
+    desc: "Diagnostic, recherche de panne et entretien de vos installations électriques.",
+    icon: "🛠️",
   },
 ]
 
@@ -33,7 +69,8 @@ export default function Services() {
       </div>
       <div className="mt-10 card p-6">
         <p className="font-medium text-trika-navy">Zone d’intervention</p>
-        <p className="text-brand-900/80">PACA, Nice et alentours.</p>
+        <p className="text-brand-900/80">{communes.join(', ')}.</p>
+        <p className="text-brand-900/80 mt-2">{horaires}</p>
       </div>
     </div>
   )
