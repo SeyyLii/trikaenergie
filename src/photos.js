@@ -6,7 +6,7 @@ export const photos = [
   p('primeur-eclairage', 'Éclairage d’un primeur'),
   p('led-salon', 'Lignes LED chez un particulier'),
   p('projecteur-avant-apres', 'Remplacement d’un projecteur par un LED'),
-  p('coffret-enseigne-toit', 'Coffret d’enseigne en toiture'),
+  p('coffret-enseigne-toit', 'Coffret électrique en toiture'),
   p('armoire-cablage', 'Câblage d’une armoire'),
   p('barre-de-cuivre', 'Raccordement sur barre de cuivre'),
   p('tableau-bureaux', 'Tableau électrique de bureaux'),
@@ -15,5 +15,5 @@ export const photos = [
   p('ajout-disjoncteurs', 'Ajout d’une rangée de disjoncteurs'),
   p('tableau-industriel', 'Tableau électrique industriel'),
   p('transformateurs', 'Raccordement de câbles de puissance'),
-  p('coffrets-enseignes', 'Coupures des enseignes'),
+  p('coffrets-enseignes', 'Coupures de proximité'),
 ]
