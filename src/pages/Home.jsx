@@ -4,6 +4,9 @@ import { communes } from '../data'
 import Diaporama from '../components/Diaporama'
 
 const avis = [
+  { name: 'Sofiane', text: 'Personne très professionnelle, à l’écoute de mes besoins. Il a su comprendre mes attentes et surtout le travail a été fait dans la propreté.' },
+  { name: 'Frédéric', text: 'Artisan très professionnel, ponctuel et efficace. Le travail a été réalisé avec soin, dans les délais annoncés et avec de bons conseils à la clé.' },
+  { name: 'Delphine', text: 'Il est venu après sa journée de travail et a vite résolu mon problème électrique. Je le remercie pour sa rapidité et son efficacité.' },
   { name: 'Sabrina', text: 'Artisan sérieux, ponctuel et très professionnel. Les finitions sont impeccables, les délais ont été respectés' },
   { name: 'Imane', text: 'Nous lui avons fait appel pour la pose d’une prise en hauteur. Le travail est propre, soigné et bien fait.' },
   { name: 'Najwâ', text: 'Un travail de qualité et l’électricien est tout autant à l’écoute que professionnel.' },
