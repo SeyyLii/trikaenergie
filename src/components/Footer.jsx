@@ -1,3 +1,5 @@
+import { communes, horaires } from '../data'
+
 export default function Footer() {
   return (
     <footer className="mt-16 border-t bg-white/70 backdrop-blur">
@@ -12,7 +14,8 @@ export default function Footer() {
           <ul className="space-y-1">
             <li>Tél : <a className="underline" href="tel:+33764294368">07 64 29 43 68</a></li>
             <li>Email : <a className="underline" href="mailto:contact@trikaenergie.fr">contact@trikaenergie.fr</a></li>
-            <li>Zone d’intervention : PACA, Nice et alentours</li>
+            <li>Zone d’intervention : {communes.join(', ')}</li>
+            <li>{horaires}</li>
           </ul>
         </div>
         <div>
