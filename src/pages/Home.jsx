@@ -42,7 +42,7 @@ export default function Home() {
       </section>
 
       <section className="max-w-6xl mx-auto px-4 pt-16">
-        <h2 className="text-2xl font-bold text-trika-navy">Ils m’ont fait confiance</h2>
+        <h2 className="text-2xl font-bold text-trika-navy">Ils nous ont fait confiance</h2>
         <div className="grid md:grid-cols-3 gap-6 mt-6">
           {avis.map((a) => (
             <figure key={a.name} className="card p-6">
@@ -58,7 +58,7 @@ export default function Home() {
       <Diaporama />
 
       <section className="max-w-6xl mx-auto px-4 py-16">
-        <h2 className="text-2xl font-bold text-trika-navy">Ce que je fais</h2>
+        <h2 className="text-2xl font-bold text-trika-navy">Ce que nous faisons</h2>
         <div className="grid md:grid-cols-3 gap-6 mt-6">
           {offres.map((o) => (
             <div key={o.titre} className="card p-6">
